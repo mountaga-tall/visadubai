@@ -111,6 +111,7 @@ img{display:block;max-width:100%}
 :root[data-theme="light"] .flag-item{background:rgba(255,255,255,.65);border-color:rgba(25,38,48,.09)}
 .flag-item:hover{transform:translateY(-5px);border-color:var(--gold);background:rgba(217,183,121,.1);box-shadow:0 12px 32px rgba(0,0,0,.13)}
 .flag-item img{width:48px;height:32px;object-fit:cover;flex-shrink:0;border-radius:4px;box-shadow:0 3px 8px rgba(0,0,0,.2);outline:1px solid rgba(255,255,255,.16)}
+.flag-item img.flag-dubai-img{object-fit:contain;border-radius:2px;box-shadow:none;outline:none}
 .flag-item>span{display:flex;flex-direction:column;gap:3px;min-width:0}
 .flag-item>span b{font-size:10px;white-space:nowrap;letter-spacing:-.01em}
 .flag-item>span small{font-size:7px;color:var(--muted-2);letter-spacing:.13em;text-transform:uppercase}
