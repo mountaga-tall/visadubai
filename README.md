@@ -29,6 +29,9 @@ Le projet est statique : il peut être publié avec **GitHub Pages** (branche \`
 
 ## Sources de référence
 - [Portail officiel des Émirats arabes unis](https://u.ae/en/information-and-services/visa-and-emirates-id)
+- [Durées des visas de résidence](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa)
+- [Green Residency — ICP](https://icp.gov.ae/en/services/uae-residency-system-guide/uae-green-residency/)
+- [Golden Visa — UAE](https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa)
 - [GDRFA Dubai](https://www.gdrfad.gov.ae/en)
 - [Emirates — informations visa pour les Émirats](https://www.emirates.com/ci/french/before-you-fly/visa-passport-information/uae-visa-information/)
 - [CEDEAO — États membres](https://www.ecowas.int/member-states/)
