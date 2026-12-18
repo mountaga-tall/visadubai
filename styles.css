@@ -230,6 +230,28 @@ img{display:block;max-width:100%}
 .legal-alert strong{font-size:10px}.legal-alert p{margin:4px 0 7px;color:#5c666a;font-size:9px;line-height:1.8}
 .legal-alert a{font-size:8px;font-weight:800;color:#8f6d3c;text-decoration:underline;text-underline-offset:3px}
 
+/* LONG-STAY OPTIONS */
+.tourist-longterm{display:flex;align-items:center;gap:18px;margin-top:22px;padding:20px 23px;background:linear-gradient(110deg,rgba(217,183,121,.13),rgba(217,183,121,.035));border:1px solid var(--line)}
+.longterm-mark{width:60px;height:60px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(217,183,121,.55);border-radius:50%;color:var(--gold);font:700 25px/1 var(--display)}
+.longterm-mark small{margin-top:3px;font:800 7px var(--font);letter-spacing:.15em}
+.tourist-longterm strong{display:block;color:var(--text);font-size:11px}
+.tourist-longterm p{margin:4px 0 5px;color:var(--muted);font-size:9px;line-height:1.8}
+.tourist-longterm a{color:var(--gold-dark);font-size:8px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.duration-spectrum{margin-top:20px;padding:28px 30px;background:rgba(24,40,50,.06);border:1px solid rgba(156,119,65,.21);color:#192630}
+.duration-spectrum-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:19px}
+.duration-spectrum-head h3{margin:6px 0 0;font:700 23px/1.2 var(--display);letter-spacing:-.05em}
+.duration-spectrum-head>p{max-width:390px;margin:0;color:#68737a;font-size:9px;line-height:1.8}
+.duration-spectrum-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.duration-spectrum-grid article{padding:17px 18px;background:rgba(255,253,248,.82);border:1px solid rgba(25,38,48,.09)}
+.duration-spectrum-grid small{display:block;color:#8f7041;font-size:7px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.duration-spectrum-grid strong{display:block;margin:8px 0 6px;color:#22343e;font:800 27px/1 var(--display);letter-spacing:-.06em}
+.duration-spectrum-grid strong em{color:#a17d48;font-size:13px;font-style:normal;letter-spacing:0}
+.duration-spectrum-grid p{margin:0;color:#697479;font-size:8px;line-height:1.8}
+.duration-spectrum-links{display:flex;flex-wrap:wrap;gap:17px;margin-top:15px}
+.duration-spectrum-links a{color:#89683b;font-size:8px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:820px){.duration-spectrum-head{align-items:flex-start;flex-direction:column;gap:8px}.duration-spectrum-head>p{max-width:600px}}
+@media(max-width:560px){.tourist-longterm{align-items:flex-start;gap:12px;padding:16px}.longterm-mark{width:49px;height:49px;font-size:21px}.duration-spectrum{padding:20px 16px}.duration-spectrum-grid{grid-template-columns:1fr}.duration-spectrum-grid article{padding:14px}.duration-spectrum-head h3{font-size:20px}.duration-spectrum-links{gap:10px}}
+
 /* STEPS & CHECKLIST */
 .process-section{background:var(--bg)}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
