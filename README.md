@@ -39,3 +39,33 @@ Le projet est statique : il peut être publié avec **GitHub Pages** (branche \`
 - [Drapeau de l’émirat de Dubaï — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Dubai.svg)
 
 Les informations sont données à titre d’orientation et peuvent évoluer. VISADUBAI n’est pas une autorité de délivrance de visas et n’est affilié ni au gouvernement des Émirats, ni à Emirates, ni à VFS Global.
+
+## Multilingual multipage website
+
+The website is available in French, English and Portuguese. Each language has the same sections, and FR / EN / PT links open the equivalent page in the selected language.
+
+### French pages
+- index.html — homepage
+- visas.html — visa categories
+- express.html — processing times and priority services
+- travail.html — employment and residence
+- etapes.html — application preparation
+- faq.html — frequently asked questions
+
+### English pages
+- en/index.html — home
+- en/visas.html — visa options
+- en/express.html — express visa
+- en/work.html — work and residence
+- en/steps.html — preparation steps
+- en/faq.html — frequently asked questions
+
+### Portuguese pages
+- pt/index.html — início
+- pt/visas.html — tipos de visto
+- pt/express.html — visto expresso
+- pt/trabalho.html — trabalho e residência
+- pt/etapas.html — preparação da viagem
+- pt/faq.html — perguntas frequentes
+
+The header adapts to desktops, tablets and mobile screens. On smaller screens, the navigation and FR / EN / PT language selector are available in the hamburger menu. The light/dark theme preference is shared between pages using local browser storage.
